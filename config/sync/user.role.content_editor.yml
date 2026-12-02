@@ -3,11 +3,13 @@ langcode: en
 status: true
 dependencies:
   config:
+    - filter.format.simple
     - node.type.page
     - taxonomy.vocabulary.tags
   module:
     - contextual
     - file
+    - filter
     - navigation
     - node
     - path
@@ -37,6 +39,7 @@ permissions:
   - 'edit terms in tags'
   - 'revert all revisions'
   - 'revert page revisions'
+  - 'use text format simple'
   - 'view all revisions'
   - 'view own unpublished content'
   - 'view page revisions'

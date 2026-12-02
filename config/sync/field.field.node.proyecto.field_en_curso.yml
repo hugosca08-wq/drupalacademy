@@ -1,0 +1,21 @@
+uuid: e6c51196-6d4e-4877-8221-990bd7b7caf1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_en_curso
+    - node.type.proyecto
+id: node.proyecto.field_en_curso
+field_name: field_en_curso
+entity_type: node
+bundle: proyecto
+label: 'En curso'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Si
+  off_label: 'No'
+field_type: boolean

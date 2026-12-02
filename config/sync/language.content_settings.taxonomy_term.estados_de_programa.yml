@@ -1,0 +1,11 @@
+uuid: 92459c18-b851-485a-ba54-689a87f8cb79
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.estados_de_programa
+id: taxonomy_term.estados_de_programa
+target_entity_type_id: taxonomy_term
+target_bundle: estados_de_programa
+default_langcode: es
+language_alterable: false
