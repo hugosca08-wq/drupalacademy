@@ -1,0 +1,18 @@
+uuid: 4e693d34-8bce-4224-97b5-632070f02861
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.prueba_de_modulos
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: node.prueba_de_modulos
+target_entity_type_id: node
+target_bundle: prueba_de_modulos
+default_langcode: site_default
+language_alterable: false

@@ -1,0 +1,18 @@
+uuid: 6e7e876c-6e0b-4f49-9e38-f3f72c01acf1
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_revisiones
+field_name: field_revisiones
+entity_type: node
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

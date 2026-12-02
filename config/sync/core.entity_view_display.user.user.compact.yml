@@ -32,4 +32,5 @@ content:
 hidden:
   field_dni: true
   field_provincia: true
+  langcode: true
   member_for: true

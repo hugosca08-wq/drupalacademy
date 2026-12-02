@@ -1,0 +1,8 @@
+uuid: 8726ecf9-d910-4bae-ad71-315fb4358c0b
+langcode: en
+status: true
+dependencies: {  }
+name: Simple
+format: simple
+weight: 0
+filters: {  }

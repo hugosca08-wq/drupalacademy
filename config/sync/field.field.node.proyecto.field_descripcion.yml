@@ -1,0 +1,26 @@
+uuid: fca654ea-a670-4e8f-9239-1804f91ef34f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_descripcion
+    - filter.format.simple
+    - node.type.proyecto
+  module:
+    - text
+id: node.proyecto.field_descripcion
+field_name: field_descripcion
+entity_type: node
+bundle: proyecto
+label: Descripción
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+  allowed_formats:
+    - simple
+field_type: text_with_summary

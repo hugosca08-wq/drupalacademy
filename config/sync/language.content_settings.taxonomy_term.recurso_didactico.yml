@@ -1,0 +1,18 @@
+uuid: cfba812c-6463-493e-b8a5-d074c1688685
+langcode: es
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.recurso_didactico
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: taxonomy_term.recurso_didactico
+target_entity_type_id: taxonomy_term
+target_bundle: recurso_didactico
+default_langcode: site_default
+language_alterable: false

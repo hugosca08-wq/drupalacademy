@@ -1,0 +1,21 @@
+uuid: 201303f5-f293-43f3-bccf-25a18c9b8418
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_fecha_inicio
+    - node.type.programa
+  module:
+    - datetime
+id: node.programa.field_fecha_inicio
+field_name: field_fecha_inicio
+entity_type: node
+bundle: programa
+label: 'Fecha Inicio'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

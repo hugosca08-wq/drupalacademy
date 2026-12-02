@@ -1,0 +1,21 @@
+uuid: fbf3952c-2a9c-4e46-8fe5-6d77c2a237c6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_fecha_fin
+    - node.type.programa
+  module:
+    - datetime
+id: node.programa.field_fecha_fin
+field_name: field_fecha_fin
+entity_type: node
+bundle: programa
+label: 'Fecha Fin'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

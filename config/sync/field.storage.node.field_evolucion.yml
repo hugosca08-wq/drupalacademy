@@ -1,0 +1,20 @@
+uuid: be247a4f-0a21-4e69-95c5-27e8271e9a1c
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - paragraphs
+id: node.field_evolucion
+field_name: field_evolucion
+entity_type: node
+type: entity_reference
+settings:
+  target_type: paragraph
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

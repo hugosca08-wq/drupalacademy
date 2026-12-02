@@ -13,12 +13,14 @@ module:
   checklistapi: 0
   ckeditor5: 0
   config: 0
+  config_translation: 0
   contextual: 0
   datetime: 0
   datetime_range: 0
   dblog: 0
   dynamic_page_cache: 0
   editor: 0
+  entity_reference_revisions: 0
   field: 0
   field_ui: 0
   file: 0
@@ -28,9 +30,11 @@ module:
   help: 0
   image: 0
   jquery_ui: 0
+  language: 0
   layout_builder: 0
   layout_discovery: 0
   link: 0
+  locale: 0
   menu_link_content: 0
   menu_ui: 0
   metatag: 0
@@ -58,7 +62,9 @@ module:
   webform_ui: 0
   yoast_seo: 0
   pathauto: 1
+  content_translation: 10
   views: 10
+  paragraphs: 11
   standard: 1000
 theme:
   olivero: 0
